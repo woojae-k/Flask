@@ -1,0 +1,73 @@
+# ======================== #
+# Operating System Files   #
+# ======================== #
+.DS_Store
+Thumbs.db
+
+# ======================== #
+# IDE / Editor Files       #
+# ======================== #
+.vscode/
+.idea/
+.project
+.classpath
+*.sublime-project
+*.sublime-workspace
+
+# ======================== #
+# General Build Artifacts  #
+# ======================== #
+# Binaries and executables
+*.o
+*.out
+*.exe
+*.dll
+*.class
+*.pyc
+*.swp
+*.bak
+*.tmp
+
+# Logs and temporary data
+*.log
+log/
+tmp/
+
+# ======================== #
+# Python specific          #
+# ======================== #
+# Byte-compiled files
+__pycache__/
+
+# Virtual environment directory
+venv/
+.venv/
+env/
+
+# Package dependencies
+# For example, if you're using a specific package manager, you might ignore its dependencies
+# For pipenv, you might ignore virtualenv folders.
+
+# ======================== #
+# C/C++ specific           #
+# ======================== #
+# Object files and executables
+*.o
+*.out
+
+# ======================== #
+# Node.js specific         #
+# ======================== #
+# Node modules directory
+node_modules/
+
+# ======================== #
+# Java specific            #
+# ======================== #
+# Compiled class files
+*.class
+
+# Maven/Gradle build directories
+target/
+build/
+.gradle/
